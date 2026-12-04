@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Six Little Hearts</title>
+    <link rel="stylesheet" href="page3.css">
+</head>
+
+<body>
+
+    <!-- Top Steps -->
+    <div class="steps">
+        <span>01</span>
+        <span>02</span>
+        <span>03</span>
+        <span>04</span>
+        <span class="active">05</span>
+        <span>06</span>
+    </div>
+
+    <!-- Heading -->
+    <h1>Six Little Hearts <span>♡</span></h1>
+
+    <p class="subtitle">
+        Touch each heart to reveal a special wish.
+    </p>
+
+    <!-- Hearts -->
+    <div class="hearts-container">
+
+        <div class="heart-box">
+            <button class="heart" onclick="showWish(0)">♥</button>
+            <div class="wish" id="wish0"></div>
+        </div>
+
+        <div class="heart-box">
+            <button class="heart" onclick="showWish(1)">♥</button>
+            <div class="wish" id="wish1"></div>
+        </div>
+
+        <div class="heart-box">
+            <button class="heart" onclick="showWish(2)">♥</button>
+            <div class="wish" id="wish2"></div>
+        </div>
+
+        <div class="heart-box">
+            <button class="heart" onclick="showWish(3)">♥</button>
+            <div class="wish" id="wish3"></div>
+        </div>
+
+        <div class="heart-box">
+            <button class="heart" onclick="showWish(4)">♥</button>
+            <div class="wish" id="wish4"></div>
+        </div>
+
+        <div class="heart-box">
+            <button class="heart" onclick="showWish(5)">♥</button>
+            <div class="wish" id="wish5"></div>
+        </div>
+
+    </div>
+
+    <!-- Next Button -->
+    <button class="next-btn" onclick="goNext()">
+        ♥ NEXT →
+    </button>
+
+    <script src="page3.js"></script>
+
+</body>
+</html>

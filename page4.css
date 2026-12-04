@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ead9f0, #f8dff0);
+    padding: 70px 20px 40px;
+}
+
+/* Top icons */
+
+.top-icons {
+    position: fixed;
+    top: 25px;
+    left: 25px;
+    right: 25px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 42px;
+}
+
+/* Letter card */
+
+.letter-card {
+    max-width: 600px;
+    margin: 80px auto 0;
+    padding: 45px 35px;
+    background: white;
+    border-radius: 30px;
+    box-shadow: 0 0 30px rgba(130, 50, 160, 0.25);
+    text-align: center;
+}
+
+/* Heading */
+
+h1 {
+    color: #7417a5;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* Letter */
+
+.letter-box {
+    max-height: 430px;
+    overflow-y: auto;
+    padding: 30px;
+    border: 3px dashed #a94dcc;
+    border-radius: 25px;
+    text-align: left;
+    background: #fffaff;
+}
+
+.letter-box p {
+    color: #333;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+/* Scrollbar */
+
+.letter-box::-webkit-scrollbar {
+    width: 8px;
+}
+
+.letter-box::-webkit-scrollbar-thumb {
+    background: #b66bd0;
+    border-radius: 10px;
+}
+
+/* Next button */
+
+.next-btn {
+    margin-top: 30px;
+    padding: 14px 38px;
+    border: none;
+    border-radius: 30px;
+    background: #8c21b0;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.next-btn:hover {
+    background: #6d168d;
+    transform: scale(1.05);
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 50px 15px 30px;
+    }
+
+    .letter-card {
+        margin-top: 60px;
+        padding: 30px 18px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .letter-box {
+        padding: 22px;
+        max-height: 420px;
+    }
+
+    .letter-box p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+}

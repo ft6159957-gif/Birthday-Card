@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    text-align: center;
+    background: #ffe8f0;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px);
+    background-size: 35px 35px;
+    padding: 30px 15px 50px;
+    overflow-x: hidden;
+}
+
+/* Steps */
+
+.steps {
+    width: 350px;
+    max-width: 95%;
+    margin: 0 auto 45px;
+    padding: 10px;
+    border-radius: 40px;
+    background: rgba(255,255,255,0.7);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.steps span {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    color: #a65a72;
+    background: #f9d9e4;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.steps .active {
+    background: #a91f50;
+    color: white;
+}
+
+/* Heading */
+
+h1 {
+    color: #8b1644;
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+h1 span {
+    color: #d72e68;
+}
+
+.subtitle {
+    color: #8b5c6c;
+    font-size: 20px;
+    margin-bottom: 45px;
+}
+
+/* Hearts */
+
+.hearts-container {
+    max-width: 800px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 45px 35px;
+}
+
+.heart-box {
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Heart button */
+
+.heart {
+    border: none;
+    background: transparent;
+    color: #d9235b;
+    font-size: 105px;
+    line-height: 1;
+    cursor: pointer;
+    transition: 0.3s;
+    text-shadow: 0 8px 15px rgba(150, 30, 70, 0.18);
+}
+
+.heart:hover {
+    transform: scale(1.12);
+}
+
+.heart:active {
+    transform: scale(0.9);
+}
+
+/* Different pink shades */
+
+.heart-box:nth-child(2) .heart {
+    color: #bd1647;
+}
+
+.heart-box:nth-child(3) .heart {
+    color: #ed6b91;
+}
+
+.heart-box:nth-child(4) .heart {
+    color: #c91d51;
+}
+
+.heart-box:nth-child(5) .heart {
+    color: #e84f7d;
+}
+
+.heart-box:nth-child(6) .heart {
+    color: #b91446;
+}
+
+/* Wish */
+
+.wish {
+    width: 220px;
+    min-height: 65px;
+    margin-top: 5px;
+    padding: 12px;
+    background: white;
+    border-radius: 15px;
+    color: #8b1644;
+    font-size: 15px;
+    line-height: 1.4;
+    box-shadow: 0 5px 15px rgba(100, 30, 50, 0.12);
+    display: none;
+    animation: appear 0.4s ease;
+}
+
+.wish.show {
+    display: block;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Next */
+
+.next-btn {
+    margin-top: 45px;
+    padding: 14px 40px;
+    border: 2px dashed #c52b60;
+    border-radius: 30px;
+    background: #fff7fa;
+    color: #a51d4c;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.next-btn:hover {
+    transform: scale(1.05);
+    background: #ffe0eb;
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+
+    h1 {
+        font-size: 35px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+    }
+
+    .hearts-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 10px;
+    }
+
+    .heart {
+        font-size: 80px;
+    }
+
+    .wish {
+        width: 150px;
+        font-size: 13px;
+    }
+}

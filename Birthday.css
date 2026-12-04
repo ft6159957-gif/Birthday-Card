@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background: #f4c4d8;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.45) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.45) 1px, transparent 1px);
+    background-size: 35px 35px;
+    text-align: center;
+    position: relative;
+    overflow-x: hidden;
+    padding: 40px 20px;
+}
+
+/* Heading */
+
+h1 {
+    color: #7c173e;
+    font-size: 55px;
+    line-height: 1.05;
+    margin-bottom: 30px;
+}
+
+/* Main area */
+
+.birthday-container {
+    max-width: 850px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+}
+
+/* Cake */
+
+.cake-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cake {
+    margin-bottom: 20px;
+}
+
+.candles {
+    font-size: 28px;
+    margin-bottom: -5px;
+}
+
+.candle {
+    margin: 0 2px;
+}
+
+.cake-top {
+    font-size: 115px;
+}
+
+/* Button */
+
+.blow-btn {
+    padding: 13px 30px;
+    border-radius: 25px;
+    border: 2px solid #777;
+    background: #fffaf5;
+    color: #5d4050;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.blow-btn:hover {
+    transform: scale(1.05);
+}
+
+#birthday-message {
+    color: #9b2355;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Calendar */
+
+.calendar {
+    width: 250px;
+    padding: 22px;
+    background: rgba(255,255,255,0.75);
+    border: 1px solid #d7b2bd;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(80,30,50,0.12);
+}
+
+.calendar h2 {
+    color: #7c173e;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.small-text {
+    font-size: 12px;
+    color: #8d6573;
+    margin-bottom: 18px;
+}
+
+.week,
+.days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.week {
+    font-size: 9px;
+    color: #7c173e;
+    margin-bottom: 12px;
+}
+
+.days {
+    font-size: 12px;
+    color: #60404c;
+}
+
+.days span {
+    padding: 5px 0;
+}
+
+/* Birthday date */
+
+.birthday-day {
+    background: #d64f83;
+    color: white !important;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+/* Decorations */
+
+.flower,
+.star {
+    position: absolute;
+}
+
+.flower {
+    font-size: 55px;
+}
+
+.flower1 {
+    left: 10px;
+    bottom: 15px;
+}
+
+.flower2 {
+    right: 10px;
+    bottom: 20px;
+}
+
+.star {
+    font-size: 60px;
+    color: #a51f57;
+}
+
+.star1 {
+    top: 35px;
+    right: 80px;
+}
+
+.star2 {
+    top: 90px;
+    right: 25px;
+}
+
+.star3 {
+    top: 120px;
+    left: 30px;
+}
+
+/* Bottom */
+
+.bottom-text {
+    margin-top: 35px;
+    color: #7c173e;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 30px 15px;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    .birthday-container {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .cake-top {
+        font-size: 90px;
+    }
+
+    .calendar {
+        width: 280px;
+    }
+
+    .star {
+        font-size: 40px;
+    }
+
+    .flower {
+        font-size: 40px;
+    }
+}
+.next-btn {
+    margin-top: 25px;
+    padding: 13px 40px;
+    border: none;
+    border-radius: 25px;
+    background: #7c173e;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.next-btn:hover {
+    transform: scale(1.05);
+    background: #9b2355;
+}

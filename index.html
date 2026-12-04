@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Surprise</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="passcode-page">
+
+        <div class="heart">💗</div>
+
+        <h1>Enter the Passcode</h1>
+
+        <p class="subtitle">
+            Enter the special 4-digit code 💕
+        </p>
+
+        <!-- Passcode boxes -->
+        <div class="passcode-boxes">
+            <input type="text" id="box1" maxlength="1" readonly>
+            <input type="text" id="box2" maxlength="1" readonly>
+            <input type="text" id="box3" maxlength="1" readonly>
+            <input type="text" id="box4" maxlength="1" readonly>
+        </div>
+
+        <!-- Number keypad -->
+        <div class="keypad">
+
+            <button onclick="addNumber('1')">1</button>
+            <button onclick="addNumber('2')">2</button>
+            <button onclick="addNumber('3')">3</button>
+
+            <button onclick="addNumber('4')">4</button>
+            <button onclick="addNumber('5')">5</button>
+            <button onclick="addNumber('6')">6</button>
+
+            <button onclick="addNumber('7')">7</button>
+            <button onclick="addNumber('8')">8</button>
+            <button onclick="addNumber('9')">9</button>
+
+            <button onclick="clearCode()">⌫</button>
+            <button onclick="addNumber('0')">0</button>
+            <button onclick="clearCode()">C</button>
+
+        </div>
+
+        <!-- Unlock button -->
+        <button class="unlock-btn" onclick="unlockBirthday()">
+            UNLOCK 💕
+        </button>
+
+        <p id="message"></p>
+
+    </div>
+
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

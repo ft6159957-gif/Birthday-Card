@@ -1,0 +1,136 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fbd2e2, #e9d7f5);
+    font-family: Georgia, serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    padding: 35px 25px;
+    background: rgba(255,255,255,0.85);
+    border-radius: 30px;
+    box-shadow: 0 10px 30px #9e668b33;
+}
+
+h1 {
+    color: #a52d65;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #a35b7e;
+    font-size: 17px;
+}
+
+.gift-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 45px auto;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.gift {
+    font-size: 140px;
+    transition: 0.5s;
+}
+
+.gift-button:hover .gift {
+    transform: scale(1.12);
+}
+
+.click-text {
+    color: #a52d65;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+.surprise {
+    display: none;
+    animation: appear 1s ease;
+}
+
+.surprise.show {
+    display: block;
+}
+
+.surprise h2 {
+    color: #bd2867;
+    font-size: 32px;
+    margin: 20px 0;
+}
+
+.cake {
+    font-size: 100px;
+    margin: 20px;
+    animation: bounce 1.5s infinite;
+}
+
+.surprise h3 {
+    color: #9e356b;
+    font-size: 25px;
+    margin: 15px;
+}
+
+.surprise p {
+    color: #74445c;
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.flowers {
+    font-size: 35px;
+    margin-top: 20px;
+}
+
+.end-text {
+    font-size: 26px !important;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@media(max-width: 500px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .gift {
+        font-size: 110px;
+    }
+
+    .surprise h2 {
+        font-size: 25px;
+    }
+}
